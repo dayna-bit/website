@@ -1,0 +1,136 @@
+<div id="dayna-portfolio">
+  <header>
+    <a class="signature" href="#dayna-portfolio">Dayna Goehringer</a>
+    <nav aria-label="Portfolio">
+      <a href="#dayna-work">Work</a>
+      <a href="#dayna-about">About</a>
+      <a href="https://cdn.websitepublisher.ai/custom/wid27524/Dayna_Goehringer_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      <a href="mailto:DaynaGoehringer@gmail.com">Contact</a>
+    </nav>
+  </header>
+  <section class="opening" aria-labelledby="dayna-title">
+    <h1 id="dayna-title">K–12 Math Curriculum<br>&amp; Learning Design</h1>
+    <div>
+      <p>I design math curriculum, assessments, and interactive lessons that help students make sense of challenging ideas.</p>
+      <a class="pill" href="#dayna-work">Explore my work <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <section class="work" id="dayna-work" aria-labelledby="dayna-work-title">
+    <h2 id="dayna-work-title">Selected work</h2>
+    <article class="feature">
+      <div class="probability" role="img" aria-label="Two overlapping circles with the shared region marked as A and B">
+        <span class="set a">A</span><span class="set b">B</span><span class="overlap">A ∩ B</span>
+      </div>
+      <div class="feature-copy">
+        <p class="category">Interactive lesson · High school</p>
+        <h3>When “OR” changes the count</h3>
+        <p>An 8–10 minute lesson on overlapping events with predictions, interactive practice, and feedback.</p>
+        <a class="project-link" href="https://project27524.websitepublisher.ai/interactive-probability.html" target="_blank" rel="noopener">Try the lesson <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <div class="projects">
+      <article>
+        <p class="category">Curriculum &amp; assessment · Grade 3</p>
+        <h3>Weather Detectives</h3>
+        <p>A standards-aligned lesson with teacher scripting, data displays, and a ten-question assessment.</p>
+        <a class="project-link" href="https://cdn.websitepublisher.ai/custom/wid27524/documents/weather-detectives-curriculum-assessment.pdf" target="_blank" rel="noopener">View curriculum sample <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="category">Professional learning · Educators</p>
+        <h3>Beyond the Score</h3>
+        <p>A self-paced course on using student responses to identify misconceptions and plan instruction.</p>
+        <a class="project-link" href="https://youtu.be/3AelaYCXqDM" target="_blank" rel="noopener">Watch the walkthrough <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+  <section class="about" id="dayna-about" aria-labelledby="dayna-about-title">
+    <h2 id="dayna-about-title">About Dayna</h2>
+    <p>K–12 mathematics educator and curriculum specialist with 15+ years of experience, including districtwide curriculum development and professional learning for more than 100 teachers.</p>
+  </section>
+</div>
+<style>
+#dayna-portfolio {
+  color-scheme: light dark;
+  --paper: light-dark(#faf6ee, #201c19);
+  --ink: light-dark(#292823, #f7f0e3);
+  --subtle: light-dark(#504b43, #d0c5b9);
+  --line: light-dark(#d9cec0, #554b42);
+  --green: light-dark(#dce9de, #293c36);
+  --pink: light-dark(#ead6ce, #513b39);
+  --pink-line: light-dark(#976b62, #c5988f);
+  --green-line: light-dark(#567a67, #89a99a);
+  --accent: light-dark(#284e42, #b9decd);
+  --button-text: light-dark(#fffaf2, #192b24);
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, sans-serif;
+  padding: 0 clamp(18px, 5vw, 52px);
+  overflow-wrap: anywhere;
+}
+#dayna-portfolio :is(h1,h2,h3,.signature) { font-family: Georgia, serif; font-weight: 400; }
+#dayna-portfolio :is(h1,h2,h3,p) { margin: 0; }
+#dayna-portfolio a { color: inherit; }
+#dayna-portfolio header {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: 10px 22px; padding: 18px 0; border-bottom: 1px solid var(--line);
+}
+#dayna-portfolio .signature { text-decoration: none; font-size: 21px; }
+#dayna-portfolio nav { display: flex; flex-wrap: wrap; gap: 7px 18px; font-size: 14px; }
+#dayna-portfolio nav a { text-decoration: none; }
+#dayna-portfolio nav a:hover { text-decoration: underline; }
+#dayna-portfolio .opening {
+  display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: end; gap: 22px 42px;
+  padding: clamp(30px, 6vw, 64px) 0;
+}
+#dayna-portfolio h1 { font-size: clamp(37px, 5.5vw, 64px); line-height: 1.06; letter-spacing: -.045em; }
+#dayna-portfolio h2 { font-size: 28px; line-height: 1.2; }
+#dayna-portfolio h3 { font-size: clamp(23px, 3vw, 35px); line-height: 1.15; }
+#dayna-portfolio p { color: var(--subtle); }
+#dayna-portfolio .pill {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; min-height: 44px;
+  padding: 0 16px; border-radius: 30px; background: var(--accent); color: var(--button-text);
+  font-size: 14px; text-decoration: none;
+}
+#dayna-portfolio .work { padding-top: 17px; border-top: 1px solid var(--line); }
+#dayna-portfolio .feature {
+  display: grid; grid-template-columns: 1.1fr .9fr; background: var(--green);
+  margin-top: 14px; border-radius: 14px; overflow: hidden;
+}
+#dayna-portfolio .feature-copy { padding: 24px clamp(18px, 3vw, 34px); }
+#dayna-portfolio article h3 { margin-top: 6px; }
+#dayna-portfolio article h3 + p { margin-top: 8px; }
+#dayna-portfolio .category { color: var(--accent); font-size: 13px; font-weight: 600; }
+#dayna-portfolio .project-link {
+  display: inline-flex; align-items: center; gap: 7px; color: var(--accent);
+  text-underline-offset: 3px; min-height: 44px; margin-top: 3px; font-size: 14px;
+}
+#dayna-portfolio .probability {
+  display: flex; justify-content: center; align-items: center;
+  position: relative; min-height: 175px; background: var(--pink);
+  background-image: linear-gradient(90deg, color-mix(in srgb, var(--pink-line) 15%, transparent) 1px, transparent 1px),
+    linear-gradient(color-mix(in srgb, var(--pink-line) 15%, transparent) 1px, transparent 1px);
+  background-size: 18px 18px; font: 21px Georgia, serif;
+}
+#dayna-portfolio .set {
+  display: grid; place-items: center; box-sizing: border-box; border: 1px solid var(--pink-line);
+  width: clamp(95px, 15vw, 150px); aspect-ratio: 1; border-radius: 50%;
+  background: color-mix(in srgb, var(--pink-line) 13%, transparent);
+}
+#dayna-portfolio .a { transform: translateX(19%); padding-right: clamp(22px, 4vw, 44px); }
+#dayna-portfolio .b {
+  transform: translateX(-19%); padding-left: clamp(22px, 4vw, 44px);
+  border-color: var(--green-line); background: color-mix(in srgb, var(--green-line) 19%, transparent);
+}
+#dayna-portfolio .overlap { position: absolute; font-size: 15px; }
+#dayna-portfolio .projects {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 22px 36px; margin-top: 20px;
+}
+#dayna-portfolio .projects article { border-top: 1px solid var(--line); padding-top: 12px; }
+#dayna-portfolio .projects h3 { font-size: 25px; }
+#dayna-portfolio .about { margin-top: 22px; padding: 16px 0 26px; border-top: 1px solid var(--line); }
+#dayna-portfolio .about p { margin-top: 6px; max-width: 64ch; }
+@media (max-width: 600px) {
+  #dayna-portfolio :is(.opening,.feature,.projects) { grid-template-columns: 1fr; }
+  #dayna-portfolio nav a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+</style>
