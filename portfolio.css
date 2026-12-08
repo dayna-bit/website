@@ -37,7 +37,6 @@ nav{gap:1.55rem;flex-wrap:wrap}
 .hero-copy .action{margin-top:1.42rem}
 .eyebrow,.board-meta,.kicker{font:700 .78rem/1.4 var(--sans);color:var(--green)}
 .eyebrow,.board-meta{text-transform:uppercase;letter-spacing:.105em}
-.ruler{display:inline-block;vertical-align:middle;width:31px;height:9px;margin-right:10px;border-bottom:1px solid #638473;background:repeating-linear-gradient(90deg,#638473 0 1px,transparent 1px 6px) left bottom/100% 5px no-repeat}
 .board{position:relative;color:#fff9e6;background-color:#244b3c;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:24px 24px;padding:clamp(18px,2.7vw,35px);border-radius:10px;box-shadow:4px 5px 0 #d8dfcb}
 .board-meta{justify-content:space-between;color:#d4dfc8;font-size:.72rem;letter-spacing:.09em;gap:1rem;border-bottom:1px solid #a0b8a247;padding-bottom:12px}
 .board h2{font-size:clamp(2.05rem,3.2vw,3.05rem);margin:19px 0 5px;letter-spacing:-.018em}
