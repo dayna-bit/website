@@ -38,7 +38,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
 
 
 
-</head>
+<link rel="stylesheet" href="portfolio-interactives.css"><script src="knot.js" defer></script></head>
 <body>
 <header><div class="wrap topbar"><a class="name" href="index.html">Dayna Goehringer</a><a class="back" href="index.html">← Back to portfolio</a></div></header>
 <main class="wrap">
@@ -54,6 +54,29 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
 <article class="card"><h2>Mathematical Focus</h2><p>Contributed to research involving polynomial knots and the structure of their coefficient spaces.</p></article>
 <article class="card"><h2>Research Process</h2><p>Engaged with formal mathematical reasoning, theorem-oriented work, and the communication of advanced mathematical ideas.</p></article>
 <article class="card"><h2>Professional Context</h2><p>The related work was included in the 2012 Joint Mathematics Meetings program and abstract materials.</p></article>
+</section>
+
+<section class="portfolio-lab" id="knot-explorer" aria-labelledby="knot-title">
+  <h2 id="knot-title">Knot Explorer</h2>
+  <p>Spin a pretzel-shaped trefoil, then examine a polynomial curve to see how a crossing can appear in a flat view.</p>
+  <div class="lab-buttons" role="group" aria-label="Choose a curve">
+    <button type="button" data-curve="trefoil" aria-pressed="true">Trefoil knot</button>
+    <button type="button" data-curve="polynomial" aria-pressed="false">Polynomial curve</button>
+  </div>
+  <canvas class="lab-chart lab-knot" width="800" height="420" role="img" aria-label="Rotatable model of a closed trefoil knot."></canvas>
+  <div class="lab-buttons" role="group" aria-label="Rotate the curve">
+    <button type="button" data-yaw="-.38" data-pitch="0">Turn left</button>
+    <button type="button" data-yaw=".38" data-pitch="0">Turn right</button>
+    <button type="button" data-yaw="0" data-pitch="-.28">Tilt up</button>
+    <button type="button" data-yaw="0" data-pitch=".28">Tilt down</button>
+    <button type="button" class="lab-front">Front view</button>
+    <button type="button" class="lab-spin" aria-pressed="false">Play rotation</button>
+  </div>
+  <p class="lab-prompt"></p>
+  <div class="lab-buttons"><button type="button" class="lab-primary lab-reveal" hidden>Reveal the two points</button></div>
+  <p class="lab-feedback" role="status"></p>
+  <details><summary>About the two models</summary><p>The closed trefoil uses a trigonometric parametrization. The second view displays a finite part of the polynomial curve <i>(t³ − 3t, t⁴ − 4t², t⁵ − 10t³)</i>, scaled independently along its three axes so its shape fits the viewer. This teaching demo illustrates projection and depth.</p></details>
+  <noscript><p>Enable JavaScript to rotate and compare the models.</p></noscript>
 </section>
 
 <section class="panel">
