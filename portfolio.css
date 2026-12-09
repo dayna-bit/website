@@ -111,3 +111,14 @@ footer{background:#203e32;color:#f6f3e9}.foot{padding-block:40px;justify-content
 @media(max-width:720px){.mast{min-height:70px}.mast nav{gap:14px}.hero,.case-hero,.experience,.case-body,.resource-grid{grid-template-columns:1fr}.hero{gap:26px}.hero-copy h1{font-size:clamp(3.9rem,10vw,5.25rem)}.hero-copy>p:not(.eyebrow){max-width:52ch}.board{padding:20px clamp(18px,4vw,28px)}.venn{max-height:193px}.proof{gap:10px}.proof div{padding-inline:12px 0}.proof dd{font-size:.8rem}.art{min-height:145px}.foot{align-items:flex-start;flex-direction:column}.contact-links{text-align:left}.case-hero .art{max-height:245px;aspect-ratio:2}.resource-grid{gap:32px}}
 @media(max-width:520px){.mast{align-items:flex-start;flex-direction:column;gap:2px;padding-block:15px 4px}.identity{font-size:1.7rem}.mast nav{width:100%;justify-content:space-between;gap:7px}.navlink,.resume{min-height:44px;display:inline-flex;align-items:center}.resume{border:0;padding:0 2px;text-decoration:underline}.hero{padding-top:32px}.hero-copy h1{font-size:clamp(3.45rem,12.5vw,4.15rem)}.cards{grid-template-columns:1fr;gap:24px}.art{min-height:167px}.proof{grid-template-columns:1fr 1fr}.proof div:last-child{display:none}.proof dt{font-size:1.85rem}.proof dd{font-size:.82rem}.filters{gap:7px}.filter{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .78rem}.board-bottom{gap:8px}.board-meta{font-size:.7rem}.case-body{gap:26px}.back,.text-link{display:inline-block;padding-block:5px}}
 @media print{.skip,.mast nav,.filters,.board button,.case-end{display:none}body{background:white}.wrap{width:95%}.cards{grid-template-columns:repeat(2,1fr)}.project,.roles article{break-inside:avoid}footer{background:white;color:#222}.foot .text-link{color:#222}}
+
+.probability-options{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 14px}
+.probability-options button{padding:.45rem .9rem}
+.probability-options button[aria-pressed="true"]{background:#203e32;color:#fff;outline:2px solid #efd29b;outline-offset:2px}
+.probability-feedback{font-weight:700;margin-bottom:.45rem}
+.board .answer{margin-bottom:1rem}
+.board .answer details{margin-top:.6rem}
+.board .answer summary{cursor:pointer;font-weight:700}
+.board .answer details p{margin-top:.35rem}
+#research .action{margin-top:1rem}
+@media(max-width:520px){.mast nav{flex-wrap:wrap;column-gap:10px;row-gap:0}}

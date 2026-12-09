@@ -54,18 +54,25 @@ if (returnLink) {
     returnLink.textContent = 'Back to ' + names[from];
   }
 }
-const reveal = document.getElementById('reveal');
-if (reveal) {
+const probabilityOptions = [...document.querySelectorAll('[data-probability]')];
+if (probabilityOptions.length) {
   const answer = document.getElementById('overlap-answer');
-  reveal.addEventListener('click', () => {
-    const show = answer.hidden;
-    answer.hidden = !show;
-    reveal.setAttribute('aria-expanded', String(show));
-    reveal.textContent = show ? 'Hide overlap' : 'Reveal overlap';
-    const values = document.getElementById('shared-numbers');
-    values.textContent = show ? '12, 24' : '?';
-    document.getElementById('venn-title').textContent = show
-      ? 'Multiples of 3 and 4 from 1 to 30. The overlap contains 12 and 24.'
-      : 'Multiples of 3 and 4 from 1 to 30. Reveal the numbers that belong to both sets.';
-  });
+  const feedback = answer.querySelector('.probability-feedback');
+  const responses = {
+    sum: '17/30 adds the two counts, including 12 and 24 twice. Each outcome should appear only once in the count.',
+    union: 'Correct. 15 of the 30 equally likely numbers meet at least one condition.',
+    intersection: '2/30 is the probability of a multiple of 3 and 4. “Or” also includes the numbers in just one group.'
+  };
+  for (const option of probabilityOptions) {
+    option.addEventListener('click', () => {
+      for (const button of probabilityOptions) {
+        button.setAttribute('aria-pressed', String(button === option));
+      }
+      document.getElementById('shared-numbers').textContent = '12, 24';
+      document.getElementById('venn-title').textContent =
+        'Of the numbers 1 through 30, eight are only multiples of 3, five are only multiples of 4, and 12 and 24 are multiples of both.';
+      answer.hidden = false;
+      feedback.textContent = responses[option.dataset.probability];
+    });
+  }
 }
